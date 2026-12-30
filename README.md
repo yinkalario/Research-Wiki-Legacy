@@ -1,3 +1,10 @@
+> [!WARNING]
+> **Deprecated — Research Wiki (Legacy)**
+>
+> This version is no longer maintained. The files and instructions below are retained for historical reference. Do not use this version for a new installation.
+>
+> If you maintain an old clone, check `git remote -v` before syncing. The repository for this history is `yinkalario/Research-Wiki-Legacy`. The former name may be reused for a different repository.
+
 **English** | [简体中文](README.zh-CN.md)
 
 <h1 align="center">

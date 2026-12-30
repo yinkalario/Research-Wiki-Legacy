@@ -1,3 +1,10 @@
+> [!WARNING]
+> **已废弃 · Research Wiki 旧版**
+>
+> 此版本已停止维护。以下文件和说明仅供历史查阅，请勿用于新安装。
+>
+> 如果你仍在使用旧克隆，请先用 `git remote -v` 核对远端再同步。本仓库的历史保留在 `yinkalario/Research-Wiki-Legacy`。原名称今后可能由另一个仓库使用。
+
 [English](README.md) | **简体中文**
 
 <h1 align="center">
